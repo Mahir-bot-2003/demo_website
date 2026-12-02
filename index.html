@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marwar Hospital — Multispeciality Healthcare in Bikaner</title>
+  <meta name="description" content="Marwar Hospital in Bikaner, Rajasthan offers 24/7 emergency care, multispeciality consultations, ICU/NICU/PICU, diagnostics, and RGHS/ESIC/TPA support.">
+  <link rel="icon" type="image/png" href="assets/marwar-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&family=Material+Symbols+Outlined:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Minimalist Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <img src="assets/marwar-logo.png" alt="Marwar Hospital Logo" class="brand-logo">
+        <div>
+          <div class="brand-title">Marwar Hospital</div>
+          <div class="brand-sub">Bikaner • Since 2012</div>
+        </div>
+      </a>
+
+      <nav id="primaryNav" class="nav-links" aria-label="Primary Navigation">
+        <a href="#departments">Specialities</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#infrastructure">Infrastructure</a>
+        <a href="#faq">FAQs</a>
+        <a href="#contact">Location &amp; Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+918302923152" class="btn btn-outline btn-sm">24/7 Helpline</a>
+        <a href="#appointments" class="btn btn-dark btn-sm">Book Enquiry</a>
+        <button id="mobileMenuBtn" class="mobile-menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Centered Minimalist Hero with 5-Doctor Portrait Showcase -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-inner hero-animate">
+          <div class="pill-badge">
+            <span class="pill-dot" aria-hidden="true"></span>
+            <span>24/7 Emergency &amp; Multispeciality Care</span>
+            <a href="#contact" class="pill-link">
+              Bikaner
+              <span class="material-symbols-outlined" aria-hidden="true" style="font-size:15px;">arrow_forward</span>
+            </a>
+          </div>
+
+          <h1 class="hero-title">Compassionate care, led by specialists</h1>
+          <p class="hero-subtitle">
+            Marwar Hospital has provided affordable, quality healthcare in Bikaner since 2012—offering experienced doctors, modern facilities, NICU, ventilators, and compassionate patient care.
+          </p>
+
+          <div class="hero-actions">
+            <a href="tel:+918302923152" class="btn btn-outline">
+              <span class="material-symbols-outlined" aria-hidden="true" style="font-size:18px; color: var(--brand-green);">call</span>
+              <span>+91 83029 23152</span>
+            </a>
+            <a href="#appointments" class="btn btn-green">Request an Appointment</a>
+          </div>
+        </div>
+
+        <!-- 5-Column Doctor Portrait Showcase (Using Real Assets) -->
+        <div class="doctor-showcase reveal">
+          <article class="portrait-card">
+            <div class="portrait-img-wrap">
+              <img src="assets/Dr.-Navneet-Suthar.webp" alt="Dr. Navneet Suthar - Department of ENT">
+            </div>
+            <div class="portrait-footer">
+              <div class="portrait-name">Dr. Navneet Suthar</div>
+              <div class="portrait-dept">Department of ENT</div>
+            </div>
+          </article>
+
+          <article class="portrait-card">
+            <div class="portrait-img-wrap">
+              <img src="assets/Dr.-Dayal-Sharma.webp" alt="Dr. Dayal Sharma - Dept of General Medicine">
+            </div>
+            <div class="portrait-footer">
+              <div class="portrait-name">Dr. Dayal Sharma</div>
+              <div class="portrait-dept">Dept of General Medicine</div>
+            </div>
+          </article>
+
+          <article class="portrait-card">
+            <div class="portrait-img-wrap">
+              <img src="assets/Dr.-GAURAV-gomber-JI.webp" alt="Dr. Gaurav Gomber - Department of Pediatrics">
+            </div>
+            <div class="portrait-footer">
+              <div class="portrait-name">Dr. Gaurav Gomber</div>
+              <div class="portrait-dept">Department of Pediatrics</div>
+            </div>
+          </article>
+
+          <article class="portrait-card">
+            <div class="portrait-img-wrap">
+              <img src="assets/Dr.-Sonika-soni.webp" alt="Dr. Sonika Soni - Department of ICU">
+            </div>
+            <div class="portrait-footer">
+              <div class="portrait-name">Dr. Sonika Soni</div>
+              <div class="portrait-dept">Department of ICU</div>
+            </div>
+          </article>
+
+          <article class="portrait-card">
+            <div class="portrait-img-wrap">
+              <img src="assets/Dr.-Shashwat-Datt-Mehta.webp" alt="Dr. Shashwat Datt Mehta - Department of ENT">
+            </div>
+            <div class="portrait-footer">
+              <div class="portrait-name">Dr. Shashwat Datt Mehta</div>
+              <div class="portrait-dept">Department of ENT</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust & Empanelment Strip -->
+    <section class="trust-strip reveal">
+      <div class="container">
+        <p class="trust-label">Trusted by 5,000+ patients across Bikaner • Empanelled &amp; 24/7 Ready</p>
+        <div class="trust-logos">
+          <span class="trust-item"><span class="material-symbols-outlined" aria-hidden="true">verified</span> RGHS Empanelled</span>
+          <span class="trust-item"><span class="material-symbols-outlined" aria-hidden="true">shield_with_heart</span> ESIC Support</span>
+          <span class="trust-item"><span class="material-symbols-outlined" aria-hidden="true">health_and_safety</span> TPA Cashless</span>
+          <span class="trust-item"><span class="material-symbols-outlined" aria-hidden="true">emergency</span> 24/7 Trauma</span>
+          <span class="trust-item"><span class="material-symbols-outlined" aria-hidden="true">monitor_heart</span> ICU • NICU • PICU</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hospital Campus & Story Split (Using Updated Assets) -->
+    <section class="section reveal">
+      <div class="container campus-split">
+        <div class="campus-gallery">
+          <div class="campus-photo tall">
+            <img src="assets/1.webp" alt="Marwar Hospital clinical care and facility">
+          </div>
+          <div class="campus-photo">
+            <img src="assets/2.webp" alt="Marwar Hospital patient care unit">
+          </div>
+          <div class="campus-photo">
+            <img src="assets/Untitled-design-18.webp" alt="Marwar Hospital specialist services">
+          </div>
+        </div>
+
+        <div>
+          <span class="section-eyebrow">About Marwar Hospital</span>
+          <h2 class="section-title">13+ years of trusted medical care in Bikaner</h2>
+          <p class="section-desc" style="margin-bottom: 24px;">
+            Established in 2012 near Tulsi Circle, Marwar Hospital combines modern diagnostic and surgical infrastructure with experienced specialists, dedicated nursing, and transparent care.
+          </p>
+          <div style="display: grid; gap: 14px; margin-bottom: 28px;">
+            <div style="display:flex; gap:12px; align-items:flex-start;">
+              <div class="icon-pill green"><span class="material-symbols-outlined" aria-hidden="true">diversity_1</span></div>
+              <div>
+                <div class="card-title" style="font-size:16px;">Our Mission</div>
+                <div class="card-text">Deliver compassionate patient care through medical excellence, advanced technology, and ethical practices.</div>
+              </div>
+            </div>
+            <div style="display:flex; gap:12px; align-items:flex-start;">
+              <div class="icon-pill"><span class="material-symbols-outlined" aria-hidden="true">visibility</span></div>
+              <div>
+                <div class="card-title" style="font-size:16px;">Our Vision</div>
+                <div class="card-text">Provide accessible, affordable, and high-quality healthcare services to the community.</div>
+              </div>
+            </div>
+          </div>
+          <a href="#appointments" class="btn btn-dark">Schedule a Consultation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Medical Specialities -->
+    <section id="departments" class="section section-subtle reveal">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">Medical Specialities</span>
+          <h2 class="section-title">Comprehensive care across 13 departments</h2>
+          <p class="section-desc">
+            Select any speciality below to pre-fill your appointment enquiry with the right clinical team.
+          </p>
+        </div>
+        <div id="departmentsGrid" class="grid-3"></div>
+      </div>
+    </section>
+
+    <!-- Full Doctors Directory -->
+    <section id="doctors" class="section reveal">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">Our Medical Team</span>
+          <h2 class="section-title">Meet our specialist doctors</h2>
+          <p class="section-desc">
+            Search by doctor name or filter by speciality to view qualifications and request a consultation.
+          </p>
+        </div>
+
+        <div class="filter-bar">
+          <input id="doctorSearch" class="input" type="search" placeholder="Search doctor by name (e.g., Suthar, Verma, Gomber)..." aria-label="Search doctor by name">
+          <select id="doctorSpecialityFilter" class="select" aria-label="Filter by speciality">
+            <option value="All">All Specialities</option>
+          </select>
+        </div>
+
+        <div id="doctorsGrid" class="grid-4"></div>
+        <p id="noDoctorsMsg" style="display:none; text-align:center; color: var(--text-muted); margin-top: 20px;">
+          No doctors matched your search criteria.
+        </p>
+      </div>
+    </section>
+
+    <!-- Infrastructure -->
+    <section id="infrastructure" class="section section-subtle reveal">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">Infrastructure &amp; Facilities</span>
+          <h2 class="section-title">Modern clinical infrastructure</h2>
+          <p class="section-desc">
+            Centrally air-conditioned hospital equipped with modular operation theatres, critical care units, and round-the-clock diagnostics.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="clean-card">
+            <div class="icon-pill green"><span class="material-symbols-outlined" aria-hidden="true">emergency</span></div>
+            <div>
+              <h3 class="card-title">24/7 Emergency &amp; Trauma</h3>
+              <p class="card-text" style="margin-top:6px;">Immediate assessment, emergency medical treatment, and round-the-clock ambulance support.</p>
+            </div>
+          </article>
+          <article class="clean-card">
+            <div class="icon-pill"><span class="material-symbols-outlined" aria-hidden="true">monitor_heart</span></div>
+            <div>
+              <h3 class="card-title">ICU, NICU &amp; PICU</h3>
+              <p class="card-text" style="margin-top:6px;">Continuous vital monitoring, ventilator support, neonatal incubators, and dedicated critical care nursing.</p>
+            </div>
+          </article>
+          <article class="clean-card">
+            <div class="icon-pill green"><span class="material-symbols-outlined" aria-hidden="true">surgical</span></div>
+            <div>
+              <h3 class="card-title">Operation Theatres</h3>
+              <p class="card-text" style="margin-top:6px;">1 Modular OT, 4 Semi-Modular OTs, and 1 Minor OT supporting laparoscopic, orthopaedic, and ENT surgeries.</p>
+            </div>
+          </article>
+          <article class="clean-card">
+            <div class="icon-pill"><span class="material-symbols-outlined" aria-hidden="true">biotech</span></div>
+            <div>
+              <h3 class="card-title">24/7 Lab &amp; X-Ray</h3>
+              <p class="card-text" style="margin-top:6px;">Round-the-clock laboratory and digital X-ray diagnostics for fast clinical turnaround.</p>
+            </div>
+          </article>
+          <article class="clean-card">
+            <div class="icon-pill green"><span class="material-symbols-outlined" aria-hidden="true">medication</span></div>
+            <div>
+              <h3 class="card-title">24/7 Medical Store</h3>
+              <p class="card-text" style="margin-top:6px;">In-house pharmacy open 24 hours for prescribed medications and surgical supplies.</p>
+            </div>
+          </article>
+          <article class="clean-card">
+            <div class="icon-pill"><span class="material-symbols-outlined" aria-hidden="true">bed</span></div>
+            <div>
+              <h3 class="card-title">AC Wards &amp; Cottage Rooms</h3>
+              <p class="card-text" style="margin-top:6px;">AC general ward, maternity ward, and single-bedded cottage rooms with central air conditioning.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Testimonial Block -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="testimonial-box">
+          <blockquote id="testimonialQuote" class="testimonial-quote">
+            “I received prompt, professional care for my vein pain at Marwar Hospital. The doctors explained every step clearly and my recovery was smooth.”
+          </blockquote>
+          <div id="testimonialAuthor" class="testimonial-author">Rajesh Sharma</div>
+          <div id="testimonialMeta" class="testimonial-meta">Patient • Bikaner, Rajasthan</div>
+
+          <div class="testimonial-dots" aria-label="Testimonial switcher">
+            <button type="button" class="dot-btn active" data-index="0" aria-label="Testimonial 1"></button>
+            <button type="button" class="dot-btn" data-index="1" aria-label="Testimonial 2"></button>
+            <button type="button" class="dot-btn" data-index="2" aria-label="Testimonial 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment Enquiry -->
+    <section id="appointments" class="section section-subtle reveal">
+      <div class="container booking-grid">
+        <div>
+          <span class="section-eyebrow">Appointment Enquiry</span>
+          <h2 class="section-title">Request your consultation</h2>
+          <p class="section-desc" style="margin-bottom: 24px;">
+            Submit your details below and our reception desk will confirm specialist availability and OPD timings.
+          </p>
+          <div class="clean-card">
+            <div style="display:flex; align-items:center; gap:12px;">
+              <div class="icon-pill green"><span class="material-symbols-outlined" aria-hidden="true">support_agent</span></div>
+              <div>
+                <div class="card-title" style="font-size:16px;">Need immediate assistance?</div>
+                <div class="card-text">Call our 24/7 helpline at <strong>+91 83029 23152</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form id="bookingForm" name="appointment-enquiry" method="POST" data-netlify="true" class="form-panel">
+          <input type="hidden" name="form-name" value="appointment-enquiry">
+          <div class="form-row">
+            <div class="field">
+              <label for="bookingDept">Department</label>
+              <select id="bookingDept" name="department" class="select"></select>
+            </div>
+            <div class="field">
+              <label for="bookingDoctor">Preferred Doctor</label>
+              <select id="bookingDoctor" name="doctor" class="select">
+                <option value="First Available Specialist">First Available Specialist</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="bookingName">Patient Full Name</label>
+              <input id="bookingName" name="patientName" type="text" class="input" required placeholder="e.g. Rajesh Sharma">
+            </div>
+            <div class="field">
+              <label for="bookingPhone">Phone Number</label>
+              <input id="bookingPhone" name="phone" type="tel" class="input" required placeholder="+91 98765 43210">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="bookingDate">Preferred Date</label>
+              <input id="bookingDate" name="preferredDate" type="date" class="input" required>
+            </div>
+            <div class="field">
+              <label for="bookingEmail">Email (Optional)</label>
+              <input id="bookingEmail" name="email" type="email" class="input" placeholder="you@example.com">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="bookingMessage">Brief Note (Optional)</label>
+            <textarea id="bookingMessage" name="message" rows="2" class="textarea" placeholder="Preferred time or general enquiry..."></textarea>
+          </div>
+
+          <div id="bookingConfirmation" class="alert-success" role="status">
+            <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+            <div>
+              <strong>Enquiry Received</strong>
+              <p id="bookingSummary" style="margin-top:2px;"></p>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-green">Submit Appointment Enquiry</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section id="faq" class="section reveal">
+      <div class="container">
+        <div class="section-header-center">
+          <img src="assets/marwar-logo.png" alt="" style="width:42px; height:42px; margin:0 auto 14px; object-fit:contain;">
+          <h2 class="section-title">Frequently asked questions</h2>
+          <p class="section-desc">Everything you need to know about OPD visits, emergency care, and appointments.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-question">
+              <span>Are specialist doctors available every day?</span>
+              <span class="material-symbols-outlined" aria-hidden="true">remove_circle_outline</span>
+            </button>
+            <div class="faq-answer">Specialists are available on scheduled days. Patients are advised to check doctor availability or call reception at +91 83029 23152 before visiting.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Do you provide 24/7 emergency services?</span>
+              <span class="material-symbols-outlined" aria-hidden="true">add_circle_outline</span>
+            </button>
+            <div class="faq-answer">Yes, Marwar Hospital provides 24/7 emergency, trauma care, ambulance, laboratory, X-ray, and medical store services.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Is a prior appointment necessary?</span>
+              <span class="material-symbols-outlined" aria-hidden="true">add_circle_outline</span>
+            </button>
+            <div class="faq-answer">Walk-ins are welcome, though prior appointment enquiries are recommended to reduce waiting time.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>What are the consultation charges?</span>
+              <span class="material-symbols-outlined" aria-hidden="true">add_circle_outline</span>
+            </button>
+            <div class="faq-answer">Consultation fees vary by specialist and department. Contact reception for exact charges.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Do you support RGHS, ESIC, and TPA?</span>
+              <span class="material-symbols-outlined" aria-hidden="true">add_circle_outline</span>
+            </button>
+            <div class="faq-answer">Yes, Marwar Hospital provides support for RGHS, ESIC, and TPA cashless hospitalisation and claim documentation.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dark Navy Contact & Location Map Footer (Matching Screenshot Reference) -->
+  <footer id="contact" class="dark-contact-footer">
+    <div class="container">
+      <div class="dark-footer-grid">
+        <div>
+          <h3 class="dark-heading">Contact Info</h3>
+          <p class="dark-text">
+            Near Sadul Colony, Near Tulsi Circle,<br>
+            14 - Main Road, Bikaner 334001, Rajasthan
+          </p>
+          <a href="tel:+918302923152" class="dark-phone">+91 83029 23152</a>
+          <p class="dark-text">
+            <a href="mailto:marwarhospital14@yahoo.com" style="color: #93c5fd;">marwarhospital14@yahoo.com</a>
+          </p>
+        </div>
+
+        <div>
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:14px;">
+            <img src="assets/marwar-logo.png" alt="Marwar Hospital Logo" style="width:36px; height:36px; border-radius:50%; background:#fff; padding:2px;">
+            <span class="dark-heading" style="margin:0;">Marwar Hospital</span>
+          </div>
+          <p class="dark-text" style="margin-bottom: 20px;">
+            Marwar Hospital has provided affordable, quality healthcare in Bikaner since 2012, offering experienced doctors, modern facilities, NICU, ventilators, and compassionate patient care.
+          </p>
+          <a href="#appointments" class="btn btn-green">REQUEST AN APPOINTMENT</a>
+        </div>
+
+        <div>
+          <div class="map-card">
+            <iframe
+              title="Marwar Hospital Location Map"
+              class="map-frame"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Marwar%20Hospital%2C%20Sadul%20Colony%2C%20Tulsi%20Circle%2C%20Bikaner%20334001&t=&z=15&ie=UTF8&iwloc=&output=embed">
+            </iframe>
+            <div class="map-bar">
+              <span>14 - Main Road, Bikaner 334001</span>
+              <a href="https://maps.google.com/?q=Marwar+Hospital+Sadul+Colony+Tulsi+Circle+Bikaner+334001" target="_blank" rel="noopener noreferrer" class="map-link">
+                <span>Open in Maps</span>
+                <span class="material-symbols-outlined" aria-hidden="true" style="font-size:15px;">open_in_new</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dark-footer-bottom">
+        <span>© 2026 Marwar Hospital, Bikaner. All rights reserved.</span>
+        <span>24/7 Emergency • Trauma • ICU • NICU • PICU • RGHS &amp; ESIC Support</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button id="backToTopBtn" class="back-to-top" type="button" aria-label="Back to top">
+    <span class="material-symbols-outlined" aria-hidden="true">keyboard_arrow_up</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
